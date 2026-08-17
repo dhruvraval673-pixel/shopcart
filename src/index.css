@@ -1,0 +1,529 @@
+.navcss {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    background: linear-gradient(90deg,
+            #184761 0%,
+            #2b7aa1 50%,
+            #1da1b3 100%);
+    gap: 3rem;
+    color: white;
+    height: 6rem;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+.link {
+    text-decoration: none;
+    color: white;
+}
+
+.link:hover {
+    color: #141717;
+}
+
+.navcss button {
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    padding: 10px 18px;
+    border-radius: 1rem;
+    color: #184761;
+}
+
+.navcss button:hover {
+    background: #184761;
+    color: white;
+
+    border-color: white;
+
+    transform: translateY(-2px);
+}
+
+.form-control {
+    width: 50px;
+}
+
+.remove-btn {
+    border: none;
+    background: red;
+    border-radius: 5px;
+    padding: 5px 10px;
+    color: white;
+}
+
+.pay {
+    border: none;
+    border-radius: 10px;
+    background: #0f766e;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* Success Page */
+.success-container {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+
+    background: #f5f7fa;
+}
+
+/* Success Card */
+.success-card {
+    width: 100%;
+    max-width: 500px;
+
+    padding: 45px 35px;
+
+    text-align: center;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    border: 1px solid #e5e7eb;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+
+    animation: successCard 0.6s ease;
+}
+
+/* Success Icon */
+.success-card::before {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 75px;
+    height: 75px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    background: #dcfce7;
+    color: #16a34a;
+
+    font-size: 42px;
+    font-weight: bold;
+}
+
+/* Main Heading */
+.success-card h4 {
+    margin: 0 0 12px;
+
+    color: #15803d;
+
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* Sub Heading */
+.success-card h5 {
+    margin: 0 0 30px;
+
+    color: #666;
+
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* Continue Shopping Button */
+.success-card button {
+    border: none;
+
+    padding: 13px 28px;
+
+    border-radius: 8px;
+
+    background: linear-gradient(90deg,
+            #184761 0%,
+            #2b7aa1 50%,
+            #1da1b3 100%);
+
+    color: white;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.success-card button:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 7px 18px rgba(24, 71, 97, 0.3);
+}
+
+
+/* Main Cart Page */
+.cart-page {
+    min-height: 100vh;
+    background: #f5f7fa;
+    padding: 40px 7%;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+.page-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.page-header h1 {
+    margin: 0;
+    color: #102a43;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.page-header p {
+    margin-top: 10px;
+    color: #666;
+    font-size: 16px;
+}
+
+/* Layout */
+.cart-layout {
+    width: 100%;
+}
+
+.cart-items {
+    width: 100%;
+    justify-content: center;
+}
+
+/* Cart Item */
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    width: 100%;
+    box-sizing: border-box;
+
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+
+    border-radius: 15px;
+    border: 1px solid #e5e7eb;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Product Image */
+.cart-item img {
+    width: 150px;
+    height: 150px;
+
+    object-fit: contain;
+
+    padding: 10px;
+    background: #f8fafc;
+    border-radius: 12px;
+
+    flex-shrink: 0;
+}
+
+/* Product Details */
+.cart-item-details {
+    flex: 1;
+}
+
+.cart-title {
+    font-size: 21px;
+    line-height: 1.4;
+    color: #102a43;
+
+    margin: 0 0 15px;
+}
+
+.cart-item-details p {
+    font-size: 17px;
+    color: #555;
+    margin: 0;
+}
+
+/* Right Side */
+.cart-item-actions {
+    min-width: 150px;
+    text-align: center;
+}
+
+.cart-item-actions p {
+    font-size: 21px;
+    font-weight: bold;
+    color: #102a43;
+
+    margin: 0 0 15px;
+}
+
+/* Remove Button */
+.remove-btn {
+    border: none;
+    background: #ef4444;
+    color: white;
+
+    padding: 10px 18px;
+
+    border-radius: 7px;
+
+    font-size: 15px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.remove-btn:hover {
+    background: #dc2626;
+    transform: translateY(-2px);
+}
+
+/* Payment Button */
+.pay {
+    display: block;
+    margin: 30px 0 0 auto;
+
+    border: none;
+
+    padding: 14px 28px;
+
+    border-radius: 8px;
+
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    background: linear-gradient(90deg,
+            #184761 0%,
+            #2b7aa1 50%,
+            #1da1b3 100%);
+
+    transition: 0.3s;
+}
+
+.pay:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 15px rgba(24, 71, 97, 0.3);
+}
+
+/* Product Container */
+.cart-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+}
+
+/* Product Card */
+.cart {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+
+    text-align: center;
+
+    border: 1px solid #e5e7eb;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.cart:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Product Image */
+.cart img {
+    width: 100%;
+    height: 200px;
+
+    object-fit: contain;
+
+    margin-bottom: 15px;
+}
+
+/* Product Name */
+.cart h3 {
+    min-height: 50px;
+
+    margin: 10px 0;
+
+    color: #102a43;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    line-height: 1.4;
+}
+
+/* Price */
+.cart #price {
+    margin: 15px 0;
+
+    color: #0f766e;
+
+    font-size: 21px;
+    font-weight: bold;
+}
+
+/* Buy Button */
+.cart button {
+    width: 100%;
+
+    padding: 12px 20px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: linear-gradient(90deg,
+            #184761 0%,
+            #2b7aa1 50%,
+            #1da1b3 100%);
+
+    color: white;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* Button Hover */
+.cart button:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px rgba(24, 71, 97, 0.3);
+}
+
+/* Payment Page */
+.payment-container {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 20px;
+
+    background: #f5f7fa;
+}
+
+/* Payment Card */
+.payment-card {
+    width: 100%;
+    max-width: 450px;
+
+    padding: 35px;
+
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+
+    border: 1px solid #e5e7eb;
+}
+
+/* Heading */
+.payment-card h4 {
+    margin: 0 0 15px;
+
+    text-align: center;
+
+    font-size: 30px;
+    color: #102a43;
+
+    font-weight: 700;
+}
+
+/* Total */
+.payment-card p {
+    text-align: center;
+
+    margin-bottom: 25px;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    color: #0f766e;
+}
+
+/* Input Fields */
+.payment-card input {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 13px 15px;
+
+    margin-bottom: 15px;
+
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+
+    outline: none;
+
+    font-size: 15px;
+
+    transition: 0.3s;
+}
+
+/* Input Focus */
+.payment-card input:focus {
+    border-color: #2b7aa1;
+
+    box-shadow: 0 0 0 3px rgba(43, 122, 161, 0.12);
+}
+
+/* Pay Button */
+.payment-card button {
+    width: 100%;
+
+    margin-top: 10px;
+
+    padding: 14px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: linear-gradient(90deg,
+            #184761 0%,
+            #2b7aa1 50%,
+            #1da1b3 100%);
+
+    color: white;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* Button Hover */
+.payment-card button:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 15px rgba(24, 71, 97, 0.3);
+}
